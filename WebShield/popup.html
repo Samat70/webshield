@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>FocusGuard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-container">
+    <h1 class="brand">FocusGuard</h1>
+    <form id="add-site-form" class="input-group">
+      <input type="text" id="site-input" placeholder="Enter site (example.com)" autocomplete="off" />
+      <button type="submit" id="add-btn">＋ Add</button>
+    </form>
+    <h2>Blocked Sites</h2>
+    <ul id="blocked-list" class="blocked-list"></ul>
+    <button id="clear-btn" class="clear-all">🗑 Clear All</button>
+    <div id="toast" class="toast"></div>
+  </div>
+<script src="popup.js"></script>
+</body>
+</html>
